@@ -59,7 +59,7 @@ App Store 申請に必要なスクリーンショットを、見出し入りで5
 
 | 環境 | URL |
 |------|-----|
-| 台紙（手で開いて見る） | http://localhost:8765/tools/screenshot-frame.html?iw=440&ih=860&scene=clear （scene は swipe / daily / clear / dark / achv） |
+| 台紙（手で開いて見る） | http://localhost:8768/tools/screenshot-frame.html?iw=440&ih=860&scene=clear （scene は swipe / daily / clear / dark / achv） |
 
 ## 作業概要と概算費用
 
