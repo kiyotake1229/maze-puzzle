@@ -10,7 +10,7 @@
 | 通信 | なし（完全オフライン） |
 | データ | 端末内のみ |
 | PWA | 対応済み（ホーム画面に追加可。一度開けば通信なしで起動。docs #0014） |
-| iOS | プロジェクト作成済み（`ios-app/`。Bundle ID `work.ltv.maze`）。GitHub Actions（Xcode 26）でビルド確認済み（実機は未確認）。プライバシーマニフェストと暗号化の申告あり（docs #0025）。手順は [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md) |
+| iOS | プロジェクト作成済み（`ios-app/`。Bundle ID `work.ltv.maze`）。GitHub Actions（Xcode 26）でビルド確認済み（実機は未確認）。プライバシーマニフェストと暗号化の申告あり（docs #0025）。起動のときに画面が真っ黒になる不具合を直した（起動画面の画像を 2048×2048 に。docs #0027）。手順は [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md) |
 | サポート | https://kiyotake1229.github.io/maze-puzzle/support.html （プライバシーポリシーを含む） |
 
 ---
@@ -90,4 +90,5 @@ node tools/test.mjs
 6. ~~毎朝の通知（ローカル通知）~~ 済み（#0020）
 7. ~~App Store 用スクリーンショット~~ 済み（#0023。`ios-app/screenshots/`）
 8. ~~プライバシーマニフェスト・暗号化の申告・ビルド確認（GitHub Actions、Xcode 26）~~ 済み（#0025）
-9. **残り**: 実機確認、App Store 申請（岩崎さん） — [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md)
+9. ~~起動のときに画面が真っ黒になる不具合（起動画面の画像が大きすぎた）~~ 済み（#0027）
+10. **残り**: 実機確認、App Store 申請（岩崎さん） — [ios-app/岩崎さんへの引き渡し手順.md](ios-app/岩崎さんへの引き渡し手順.md)
